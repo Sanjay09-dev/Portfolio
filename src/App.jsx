@@ -16,7 +16,7 @@ const NAV = [
 
 const TERMINAL_LINES = [
   { cmd: "whoami", out: "Gurram Sanjay — Full Stack Developer" },
-  { cmd: "stack --list", out: "Java · Spring Boot · React · MySQL" },
+  { cmd: "stack --list", out: "Java · Spring Boot · React · MySQL · PostgreSQL" },
   { cmd: "status", out: "Available for work" },
 ];
 
@@ -29,8 +29,8 @@ const FACTS = [
 
 const STACK = [
   { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React"] },
-  { group: "Backend", items: ["Java", "Spring Boot", "REST APIs"] },
-  { group: "Database", items: ["MySQL"] },
+  { group: "Backend", items: ["Java", "Spring Boot","Fast API","Express.js"] },
+  { group: "Database", items: ["MySQL","PostgreSQL"] },
   { group: "Tools", items: ["GitHub", "Power BI", "Excel"] },
   { group: "Problem Solving", items: ["Algorithmic Thinking", "Optimization"] },
 ];
@@ -85,10 +85,6 @@ const CONTACTS = [
     icon: "phone",
   },
 ];
-
-/* ---------------------------------------------------
-   Icons — small inline SVGs, no external icon library
---------------------------------------------------- */
 function Icon({ name, size = 18 }) {
   const props = {
     width: size,
@@ -149,10 +145,6 @@ function Icon({ name, size = 18 }) {
       return null;
   }
 }
-
-/* ---------------------------------------------------
-   Terminal — types out the command lines once on load
---------------------------------------------------- */
 function Terminal() {
   const [rows, setRows] = useState([]);
 
@@ -218,10 +210,6 @@ function Terminal() {
     </div>
   );
 }
-
-/* ---------------------------------------------------
-   Reveal on scroll
---------------------------------------------------- */
 function useReveal() {
   useEffect(() => {
     const els = document.querySelectorAll("[data-reveal]");
