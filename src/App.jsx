@@ -28,10 +28,12 @@ const FACTS = [
 ];
 
 const STACK = [
-  { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React"] },
+  { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React.js"] },
+  { group: "Libraries & Frameworks", items: ["Bootstrap", "Tailwind CSS"]},
   { group: "Backend", items: ["Java", "Spring Boot","Fast API","Express.js"] },
-  { group: "Database", items: ["MySQL","PostgreSQL"] },
-  { group: "Tools", items: ["GitHub", "Power BI", "Excel"] },
+  { group: "Database", items: ["MySQL","PostgreSQL","MongoDB"] },
+  { group: "Tools", items: ["GitHub", "Power BI", "Docker", "Excel"] },
+  { group: "Programming Languages", items: ["Java", "Python", "C++"] },
   { group: "Problem Solving", items: ["Algorithmic Thinking", "Optimization"] },
 ];
 
