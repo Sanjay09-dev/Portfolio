@@ -16,7 +16,7 @@ const NAV = [
 
 const TERMINAL_LINES = [
   { cmd: "whoami", out: "Gurram Sanjay — Full Stack Developer" },
-  { cmd: "stack --list", out: "Java · Spring Boot · React · MySQL · PostgreSQL" },
+  { cmd: "stack --list", out: "Java · Spring Boot · React · PostgreSQL" },
   { cmd: "status", out: "Available for work" },
 ];
 
@@ -29,10 +29,10 @@ const FACTS = [
 
 const STACK = [
   { group: "Frontend", items: ["HTML", "CSS", "JavaScript", "React.js"] },
-  { group: "Libraries & Frameworks", items: ["Bootstrap", "Tailwind CSS"]},
-  { group: "Backend", items: ["Java", "Spring Boot","Fast API","Express.js"] },
-  { group: "Database", items: ["MySQL","PostgreSQL","MongoDB"] },
-  { group: "Tools", items: ["GitHub", "Power BI", "Docker", "Excel"] },
+  { group: "Libraries & Frameworks", items: ["Express.js", "Tailwind CSS"]},
+  { group: "Backend", items: ["Java", "Spring Boot","REST API","Node.js"] },
+  { group: "Database", items: ["PostgreSQL","MongoDB"] },
+  { group: "Tools", items: ["Git&GitHub", " Docker", "Power BI", "Excel"] },
   { group: "Programming Languages", items: ["Java", "Python", "C++"] },
   { group: "Problem Solving", items: ["Algorithmic Thinking", "Optimization"] },
 ];
@@ -42,7 +42,7 @@ const PROJECTS = [
     slug: "hospital-management",
     name: "Hospital Management System",
     desc: "Role-based hospital platform with dedicated admin, doctor, and patient dashboards for scheduling, records, and approvals.",
-    tags: ["Java", "Spring Boot", "MySQL"],
+    tags: ["Java", "Spring Boot", "PostgreSQL"],
     code: "https://github.com/Sanjay09-dev",
   },
   {
@@ -376,7 +376,7 @@ export default function App() {
               I'm a full stack developer who likes making software that's
               boring in the right way — predictable, easy to reason about,
               and built to hold up under real use. My core stack is Java,
-              Spring Boot, SQL, and React, and I'm currently spending time on
+              Spring Boot, PostgreSQL, and React, and I'm currently spending time on
               AI-assisted developer tools alongside enterprise application
               patterns.
             </p>
