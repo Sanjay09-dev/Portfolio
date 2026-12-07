@@ -1,122 +1,170 @@
-<div align="center">
+# Sanjay Gurram | Full Stack Java Developer
 
-# Portfolio Website Template: Next.js, 3D Hero, Admin Panel & SEO
+<p align="center">
+  <img src="public/og.jpg" alt="Sanjay Gurram Portfolio" width="100%" />
+</p>
 
-**A free, production-ready developer portfolio template.** 3D animated hero, a built-in admin
-panel that captures your contact-form leads, and full SEO out of the box: sitemap, structured data
-and Open Graph. Build your personal website with Next.js 16, React 19, TypeScript, Three.js and
-Tailwind CSS v4.
+<h3 align="center">
+  A 3D Interactive Developer Portfolio
+</h3>
 
-[**Live Demo**](https://www.hasnainirfan.com) · [Documentation](docs/) · [Deploy](docs/deployment.md)
+<p align="center">
+  Showcasing my skills, projects, and journey as a Full Stack Java Developer.
+</p>
 
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
-[![Three.js](https://img.shields.io/badge/Three.js-r184-000000?logo=threedotjs&logoColor=white)](https://threejs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE)
+<p align="center">
+  <a href="https://github.com/Sanjay09-dev">GitHub</a> •
+  <a href="https://linkedin.com/in/sanjay-gurram">LinkedIn</a> •
+  <a href="mailto:gurramsanjay06@gmail.com">Email</a>
+</p>
 
-[![Developer portfolio website template with 3D animated hero, built with Next.js, Three.js and Tailwind CSS](docs/images/screenshot.jpg)](https://www.hasnainirfan.com)
+---
 
-</div>
+## About
 
-## What you get
+Welcome to my personal developer portfolio!
 
-Most portfolio templates give you a page and stop. This one also tells you who got in touch, and
-makes sure people can find you.
+I'm Sanjay Gurram, a Full Stack Java Developer passionate about building scalable, secure, and intelligent web applications.
 
-| | |
-| --- | --- |
-| **3D portfolio** | Animated GLTF hero, a GPU shader globe that travels with your scroll, a pinned horizontal case-study showcase, and scroll-driven reveals throughout |
-| **Admin panel** | Enquiries save to *your* Supabase database and appear in a private inbox at `/admin` with search, pagination and delete. No form-service fee, no one else holding your leads |
-| **SEO ready** | `sitemap.xml`, `robots.txt`, canonical URLs, Open Graph, Twitter cards and JSON-LD structured data, all generated from your own content |
+This portfolio showcases my technical skills, projects, and development journey through an interactive experience built with modern web technologies.
 
-Every string, project and testimonial lives in `constants/`, one typed file per domain. Fork it,
-edit that folder, and it is your portfolio, with no component changes needed.
+## Tech Stack
 
-## Features
+**Frontend**
+- React.js
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
 
-**Design:** 3D animated hero · shader globe · pinned case-study showcase · sticky service cards ·
-experience timeline · skills marquee · particle field · parallax background · responsive from 320px ·
-respects `prefers-reduced-motion`
+**Backend**
+- Java
+- Spring Boot
+- Node.js
+- Express.js
+- REST APIs
 
-**Admin & leads:** contact form → your database · private inbox with search and pagination ·
-Supabase Auth + an `admin_users` allowlist · an acknowledgement email to the visitor and the lead to
-you · **zero secrets in the repo**
+**Databases**
+- PostgreSQL
+- MongoDB
 
-**SEO:** sitemap · robots · canonical · Open Graph + Twitter cards · JSON-LD (`Person`, `WebSite`,
-`ProfilePage`, `ProfessionalService`) · Web App Manifest · generated favicons · self-hosted fonts ·
-`/admin` excluded from indexing
+**Tools & Technologies**
+- Git & GitHub
+- Docker
+- Three.js
+- React Three Fiber
+- Motion
 
-**Code:** TypeScript strict · 0 lint errors · no file over 250 lines · organised by kind
-(`constants/` `types/` `hooks/` `helpers/` `animations/`) · runs with an empty `.env`
+## Featured Projects
 
-## Tech stack
+### 1. FraudGuard
 
-Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Three.js + React Three Fiber ·
-Motion · Supabase (Postgres, Auth, RLS, Edge Functions) · Vercel
+A real-time fraud detection system designed to identify suspicious transactions through risk scoring and automated decision-making.
 
-## Quick start
+**Technologies:** React, Java, Spring Boot, PostgreSQL, Python, Docker.
+
+GitHub: [FraudGuard Repository](https://github.com/Sanjay09-dev/fraudguard)
+
+### 2. AI-SmartFolio
+
+An AI-powered portfolio builder designed to help users create personalized developer portfolios with customizable templates and AI-assisted content generation.
+
+**Technologies:** React, Java, Spring Boot, PostgreSQL, AI Integration.
+
+## Portfolio Features
+
+- Interactive 3D hero experience.
+- Animated personal portrait.
+- Responsive user interface.
+- Smooth scrolling and motion effects.
+- Skills and technology showcase.
+- Featured project presentations.
+- Contact section.
+- SEO-friendly structure.
+
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### Prerequisites
+
+- Node.js 20.9 or later.
+- npm.
+- Git.
+
+### Installation
+
+Clone the repository:
 
 ```bash
-git clone https://github.com/HasnainIrfan/myportfolio.git
-cd myportfolio
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Navigate into the project:
+
+```bash
+cd YOUR_PROJECT_FOLDER
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open <http://localhost:3000>. Requires Node 20.9+. **No environment variables needed.** The site
-builds, deploys and runs with an empty `.env`.
+Open:
 
-## Environment variables
+```text
+http://localhost:3000
+```
 
-Four, all optional:
+### Available Commands
 
-| Variable | Purpose |
-| --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Your domain. Drives the sitemap, canonical and Open Graph URLs. |
-| `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Google Search Console token. Renders the verification meta tag. |
-| `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anon key |
+```bash
+npm run dev
+npm run lint
+npm run build
+npm run start
+```
 
-There are **no server-only secrets**: no admin password, no session key, no service-role key, no
-SMTP credentials. Row-level security does the enforcing, and SMTP lives in Supabase.
+## Project Structure
 
-## Make it yours
+```text
+portfolio/
+├── app/
+├── animations/
+├── components/
+│   ├── portfolio/
+│   └── sections/
+├── constants/
+├── hooks/
+├── helpers/
+├── public/
+│   ├── images/
+│   └── models/
+├── types/
+├── package.json
+└── README.md
+```
 
-1. **Content:** edit `constants/` (hero, projects, services, experience, reviews, skills, socials)
-2. **Images:** `public/assets/`, and replace `public/og.jpg` with your own 1200×630 preview
-3. **Colours:** the `@theme` block at the top of `app/globals.css`
-4. **SEO:** `constants/seo-constants.ts`, then set `NEXT_PUBLIC_SITE_URL`
-5. **3D model:** drop a `.glb` in `public/models/` and update `components/portfolio/astronaut.tsx`
+## Connect With Me
 
-Full walkthrough: [`docs/customization.md`](docs/customization.md)
+- **GitHub:** https://github.com/Sanjay09-dev
+- **LinkedIn:** https://linkedin.com/in/sanjay-gurram
+- **Email:** gurramsanjay06@gmail.com
 
-## Deployment
+---
 
-Import the repo on Vercel and ship. There is nothing to configure. Add the Supabase values when you want the
-contact form and admin panel. Setup for the database, admin account and lead emails:
-[`docs/deployment.md`](docs/deployment.md).
+<p align="center">
+  Designed and developed by <strong>Sanjay Gurram</strong>
+</p>
 
-## Documentation
-
-| | |
-| --- | --- |
-| [`docs/customization.md`](docs/customization.md) | Making it your own, end to end |
-| [`docs/deployment.md`](docs/deployment.md) | Vercel, Supabase, Edge Function, checklist |
-| [`docs/admin.md`](docs/admin.md) | Admin panel: auth model, SQL, lead emails |
-| [`docs/architecture.md`](docs/architecture.md) | Project structure, the 3D layer, auth, database |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Conventions and PR flow |
-
-## Credits & licensing
-
-Code is [MIT](LICENSE). The content and assets are **not** - see [`NOTICE`](NOTICE).
-Replace them before deploying:
-
-- Personal content (name, biography, project write-ups, testimonials, résumé) belongs to Hasnain Irfan
-- `public/models/*.glb` is third-party fan art from Sketchfab, so **check its licence and keep the attribution**
-- Project screenshots and client logos belong to their owners
-
-3D helpers by [pmndrs](https://github.com/pmndrs), animation by [Motion](https://motion.dev).
-
-If this helped you build your portfolio website, a ⭐ is very welcome.
+<p align="center">
+  Always learning. Always building. Always improving.
+</p>
